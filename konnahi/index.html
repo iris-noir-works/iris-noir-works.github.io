@@ -5,85 +5,103 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>開運カレンダー - 今日はこんな日（Konnahi）— 使い方とサポート</title>
   <meta name="description" content="開運カレンダー - 今日はこんな日（Konnahi）の使い方、よくある質問、お問い合わせ">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="mast">
+    <a class="brand" href="./">Konnahi <span> / GUIDE</span></a>
+    <nav aria-label="ページ内メニュー">
+      <a href="#about">対象の暦注</a>
+      <a href="#today">今日の暦注</a>
+      <a href="#widget">ウィジェット</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </header>
   <main>
-    <article class="card">
-      <p class="eyebrow">Konnahi</p>
-      <h1>今日はこんな日。</h1>
-      <p class="lead">
-        「開運カレンダー - 今日はこんな日」（Konnahi）は、日本の暦注をその日の情報として確認できる iPhone・iPad 対応のアプリです。
-        アプリとウィジェットで、今日がどんな日かを知らせます。
-      </p>
-
-      <nav>
-        <a href="#about">対象の暦注</a>
-        <a href="#today">今日の暦注</a>
-        <a href="#widget">ウィジェット</a>
-        <a href="#faq">よくある質問</a>
-        <a href="#contact">お問い合わせ</a>
-      </nav>
-
-      <h2 id="about">対象の暦注</h2>
-      <p>次の13の暦注を判定します。</p>
-      <ul>
-        <li>吉日：天赦日、一粒万倍日、己巳の日、甲子の日、寅の日、巳の日、大安、大明日、天恩日</li>
-        <li>注意日：不成就日、三隣亡、仏滅、赤口</li>
-      </ul>
-      <p>
-        日付は日本時間（JST）で判定します。対応期間は 2000年1月1日〜2050年12月31日です。
-        判定はアプリに同梱したデータを使って端末内で行い、通信は行いません。
-      </p>
-
-      <h2 id="today">今日の暦注</h2>
-      <p>アプリを開くと、今日の暦注が表示されます。</p>
-      <ul>
-        <li>旧暦の日付・六曜・干支</li>
-        <li>当日成立している全暦注（吉日・注意日）</li>
-        <li>おすすめ行動・注意行動</li>
-      </ul>
-      <p>暦注をタップすると、詳細画面で意味・由来・採用した説などを確認できます。</p>
-      <p>関係のある暦注が重なる日は、ほかの暦注との関係が今日の画面の「暦注の関係」に表示されます。</p>
-
-      <h2 id="widget">ウィジェット</h2>
-      <p>その日の代表的な暦注を、ロック画面とホーム画面に表示できます。日付が変わると自動で切り替わります。</p>
-      <table class="keys">
-        <tr><th>ロック画面</th><td>円形（アイコンのみ）／長方形</td></tr>
-        <tr><th>ホーム画面</th><td>小・中（アイコンと代表暦注名）</td></tr>
-      </table>
-      <ul>
-        <li>ロック画面：ロック画面を長押し ▸「カスタマイズ」▸ ウィジェットの追加から「今日はこんな日」を選びます。</li>
-        <li>ホーム画面：ホーム画面を長押し ▸ 編集 ▸「ウィジェットを追加」から「今日はこんな日」を選びます。</li>
-        <li>ウィジェットをタップすると、アプリの「今日の暦注」が開きます。</li>
-      </ul>
-      <p>
-        ウィジェットに出る「代表暦注」は、表示のための決まりで選んでいます（特別な吉日を優先し、注意日が重なる日は注意日を代表にします）。
-        吉凶の順位付けではありません。その日のすべての暦注はアプリで確認できます。
-      </p>
-
-      <h2 id="faq">よくある質問</h2>
-      <dl class="faq">
-        <dt>海外にいるときの日付はどうなりますか</dt>
-        <dd>暦注は日本時間（JST）の日付で判定します。</dd>
-        <dt>「対象の暦注に該当しません」と表示されます</dt>
-        <dd>その日は、対象の13暦注のどれにも当たらない日です。</dd>
-        <dt>「非対応」と表示されます</dt>
-        <dd>対応期間（2000年〜2050年）の外の日付です。</dd>
-        <dt>通知はありますか</dt>
-        <dd>通知機能はありません。ウィジェットでその日の暦注を確認できます。</dd>
-      </dl>
-
-      <h2 id="contact">お問い合わせ</h2>
-      <p>不具合やご質問は<a href="../support.html#konnahi">サポートページ</a>からご連絡ください。</p>
-
-      <nav>
-        <a href="../index.html">トップへ戻る</a>
-        <a href="../support.html#konnahi">サポート</a>
-        <a href="../privacy.html#konnahi">プライバシーポリシー</a>
-      </nav>
-    </article>
+    <section class="hero" aria-labelledby="guide-title">
+      <div>
+        <h1 id="guide-title">開運カレンダー - 今日はこんな日（Konnahi）</h1>
+        <p class="lead">
+          「開運カレンダー - 今日はこんな日」（Konnahi）は、日本の暦注をその日の情報として確認できる iPhone・iPad 対応のアプリです。
+          アプリとウィジェットで、今日がどんな日かを知らせます。
+        </p>
+        <a class="button" href="#today">使い方を見る <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="images/today.png" width="331" height="720" alt="旧暦の日付や当日の吉日を表示する、Konnahi の「今日の暦注」画面">
+        <figcaption>iPhone での表示例</figcaption>
+      </figure>
+    </section>
+    <section id="about" class="section">
+      <h2>対象の暦注</h2>
+      <div class="prose">
+        <p>次の13の暦注を判定します。</p>
+        <ul>
+          <li>吉日：天赦日、一粒万倍日、己巳の日、甲子の日、寅の日、巳の日、大安、大明日、天恩日</li>
+          <li>注意日：不成就日、三隣亡、仏滅、赤口</li>
+        </ul>
+        <p>
+          日付は日本時間（JST）で判定します。対応期間は 2000年1月1日〜2050年12月31日です。
+          判定はアプリに同梱したデータを使って端末内で行い、通信は行いません。
+        </p>
+      </div>
+    </section>
+    <section id="today" class="section tinted">
+      <h2>今日の暦注</h2>
+      <div class="prose">
+        <p>アプリを開くと、今日の暦注が表示されます。</p>
+        <ul>
+          <li>旧暦の日付・六曜・干支</li>
+          <li>当日成立している全暦注（吉日・注意日）</li>
+          <li>おすすめ行動・注意行動</li>
+        </ul>
+        <p>暦注をタップすると、詳細画面で意味・由来・採用した説などを確認できます。</p>
+        <p>関係のある暦注が重なる日は、ほかの暦注との関係が今日の画面の「暦注の関係」に表示されます。</p>
+      </div>
+    </section>
+    <section id="widget" class="section">
+      <h2>ウィジェット</h2>
+      <div class="prose">
+        <p>その日の代表的な暦注を、ロック画面とホーム画面に表示できます。日付が変わると自動で切り替わります。</p>
+        <table class="keys">
+          <tr><th>ロック画面</th><td>円形（アイコンのみ）／長方形</td></tr>
+          <tr><th>ホーム画面</th><td>小・中（アイコンと代表暦注名）</td></tr>
+        </table>
+        <ul>
+          <li>ロック画面：ロック画面を長押し ▸「カスタマイズ」▸ ウィジェットの追加から「今日はこんな日」を選びます。</li>
+          <li>ホーム画面：ホーム画面を長押し ▸ 編集 ▸「ウィジェットを追加」から「今日はこんな日」を選びます。</li>
+          <li>ウィジェットをタップすると、アプリの「今日の暦注」が開きます。</li>
+        </ul>
+        <p>
+          ウィジェットに出る「代表暦注」は、表示のための決まりで選んでいます（特別な吉日を優先し、注意日が重なる日は注意日を代表にします）。
+          吉凶の順位付けではありません。その日のすべての暦注はアプリで確認できます。
+        </p>
+      </div>
+    </section>
+    <section id="faq" class="section tinted">
+      <h2>よくある質問</h2>
+      <div class="faq">
+        <details><summary>海外にいるときの日付はどうなりますか</summary><p>暦注は日本時間（JST）の日付で判定します。</p></details>
+        <details><summary>「対象の暦注に該当しません」と表示されます</summary><p>その日は、対象の13暦注のどれにも当たらない日です。</p></details>
+        <details><summary>「非対応」と表示されます</summary><p>対応期間（2000年〜2050年）の外の日付です。</p></details>
+        <details><summary>通知はありますか</summary><p>通知機能はありません。ウィジェットでその日の暦注を確認できます。</p></details>
+      </div>
+    </section>
+    <section id="contact" class="section">
+      <h2>お問い合わせ</h2>
+      <div class="prose">
+        <p>不具合やご質問は<a href="../support.html#konnahi">サポートページ</a>からご連絡ください。</p>
+      </div>
+    </section>
   </main>
-  <footer>© 2026</footer>
+  <footer>
+    <span>Konnahi</span>
+    <nav aria-label="フッター">
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="../">アプリのサポート一覧</a>
+    </nav>
+    <small>© 2026 Iris Noir Works</small>
+  </footer>
 </body>
 </html>

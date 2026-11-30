@@ -1,0 +1,22 @@
+@import url("../memory-side/style.css");
+
+:root {
+  --ink: #2f2a24;
+  --paper: #fffdf8;
+  --muted: #6f675e;
+  --line: #ded7cb;
+}
+
+.hero { background: #f6f2e9; }
+.hero h1 { font-size: clamp(2rem, 4vw, 3.5rem); }
+.hero-image { max-width: min(260px, 100%); }
+.hero-image img { box-shadow: 10px 10px 0 #e2d7c5; }
+.tinted { background: #f6f2e9; }
+
+.keys { width: 100%; border-collapse: collapse; }
+.keys th, .keys td {
+  padding: .6rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
