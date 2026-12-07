@@ -5,8 +5,8 @@
 }
 .guide-shot {
   display: grid;
-  grid-template-rows: 1fr auto;
-  align-items: end;
+  grid-template-rows: auto auto;
+  align-content: start;
   min-width: 0;
   margin: 0;
   gap: .5rem;
@@ -21,6 +21,7 @@
 .guide-shot figcaption {
   text-align: center;
   font-size: .85rem;
+  min-height: 2.8em;
 }
 #library .cards > article,
 #controls .cards > article,
@@ -49,7 +50,8 @@
   #devices .device-row { grid-template-columns: 1fr; }
   #customize .guide-shots { grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); }
   .guide-shots { gap: .75rem; }
-  .guide-shot figcaption { min-height: 2.5em; }
+  .gallery-section .guide-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-section .guide-shot:last-child { grid-column: 1 / -1; }
 }
 @media (min-width: 701px) {
   #devices .device-row {
