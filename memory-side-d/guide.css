@@ -63,5 +63,14 @@
   #devices dd { display: contents; }
   #devices dd p { grid-area: 2 / 1; margin: 0; }
   #devices dd .guide-shots { grid-area: 1 / 2 / span 2; }
-  #devices dd .guide-shots:has(> :only-child) { grid-template-columns: 1fr; }
+}
+#devices dd .guide-shots:has(> :only-child) { grid-template-columns: 1fr; }
+@media (max-width: 700px) {
+  #library .guide-shot img,
+  #controls .guide-shot img,
+  #start .guide-shot img,
+  #devices .guide-shots:has(> :only-child) img {
+    height: 14rem;
+  }
+  #customize img { height: 10rem; }
 }
