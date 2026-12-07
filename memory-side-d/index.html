@@ -6,6 +6,7 @@
   <title>MEMORY SIDE -D — 使い方とサポート</title>
   <meta name="description" content="MEMORY SIDE -D の操作ガイド。音楽のセット、Library、端末ごとの表示、カラー設定をご案内します。">
   <link rel="stylesheet" href="../memory-side/style.css">
+  <link rel="stylesheet" href="guide.css">
 </head>
 <body>
   <header class="mast">
@@ -27,10 +28,10 @@
 
     <section class="section gallery-section" aria-labelledby="screenshots-title">
       <div class="section-head"><h2 id="screenshots-title">アプリの画面</h2></div>
-      <div class="gallery">
-        <figure><img src="images/iphone-closed.jpg" alt="iPhoneのカセットデッキ画面"><figcaption>iPhone のプレーヤー</figcaption></figure>
-        <figure><img loading="lazy" src="images/iphone-library.jpg" alt="iPhoneでドア内に開いたアルバム一覧"><figcaption>iPhone の Library</figcaption></figure>
-        <figure class="wide"><img loading="lazy" src="images/ipad-library.jpg" alt="iPad横向きでLibraryとデッキを並べた画面"><figcaption>iPad 横向きの Library とデッキ</figcaption></figure>
+      <div class="guide-shots">
+        <figure class="guide-shot"><img src="images/iphone-closed.jpg" alt="iPhoneのカセットデッキ画面"><figcaption>iPhone のプレーヤー</figcaption></figure>
+        <figure class="guide-shot"><img loading="lazy" src="images/iphone-library.jpg" alt="iPhoneでドア内に開いたアルバム一覧"><figcaption>iPhone の Library</figcaption></figure>
+        <figure class="guide-shot"><img loading="lazy" src="images/ipad-library.jpg" alt="iPad横向きでLibraryとデッキを並べた画面"><figcaption>iPad 横向きの Library とデッキ</figcaption></figure>
       </div>
     </section>
 
@@ -41,11 +42,11 @@
       </div>
       <ol class="steps">
         <li><b>Library を開く</b><p>端末や向きに応じた開き方は、<a href="#library">Library の開き方</a>をご覧ください。</p>
-          <figure class="inline-shot"><img loading="lazy" src="images/iphone-02-open.jpg" alt="ドアを開いたiPhoneのデッキとOPEN / CLOSEキー"></figure></li>
+          <figure class="guide-shot"><img loading="lazy" src="images/iphone-02-open.jpg" alt="ドアを開いたiPhoneのデッキとOPEN / CLOSEキー"></figure></li>
         <li><b>聴きたい音楽を探す</b><p>ALBUMS、ARTISTS、PLAYLISTS、SONGS から選びます。SEARCH LIBRARY では自分のライブラリを、DISCOVER では Apple Music のカタログを検索できます。</p>
-          <figure class="inline-shot"><img loading="lazy" src="images/iphone-library.jpg" alt="iPhoneのLibraryに表示されたアルバム一覧"></figure></li>
+          <figure class="guide-shot"><img loading="lazy" src="images/iphone-library.jpg" alt="iPhoneのLibraryに表示されたアルバム一覧"></figure></li>
         <li><b>SET する</b><p>アルバムやプレイリストの SET を押すか、曲一覧から聴きたい曲を選びます。iPhone、iPad、Duo の外側および内側の固定表示では、装填が終わると再生が始まります。テーブルトップで SET した場合は、必要に応じて下側の再生キーを押してください。</p>
-          <figure class="inline-shot"><img loading="lazy" src="images/iphone-04-library-tracks.jpg" alt="Libraryの曲一覧と再生操作パネル"></figure></li>
+          <figure class="guide-shot"><img loading="lazy" src="images/iphone-04-library-tracks.jpg" alt="Libraryの曲一覧と再生操作パネル"></figure></li>
       </ol>
     </section>
 
@@ -56,16 +57,16 @@
           <h3>iPhone／iPad 縦向き／Duo 外側</h3>
           <p>パネル右端の OPEN / CLOSE キーでドアを開き、カセットを右へスワイプします。カセットが抜けると、ドアの範囲内に Library のリストが開きます。操作パネルは常に表示され、再生中の音楽は続きます。</p>
           <p>Library を閉じて元のカセットに戻るには、OPEN / CLOSE をもう一度押します。別の音楽を選ぶと、選んだカセットが装填されます。</p>
-          <figure class="inline-shot"><img loading="lazy" src="images/iphone-02-open.jpg" alt="iPhoneでドアを開いたデッキ"></figure>
+          <figure class="guide-shot"><img loading="lazy" src="images/iphone-02-open.jpg" alt="iPhoneでドアを開いたデッキ"></figure>
         </article>
         <article>
           <h3>Duo 内側／iPad 横向き</h3>
           <p>開いたデッキの横に Library が並びます。デッキは開いた状態で固定され、選曲やカセットの交換は Library から行います。</p>
-          <figure class="inline-shot"><img loading="lazy" src="images/ipad-library.jpg" alt="横向きのiPadで並ぶLibraryとデッキ"></figure>
+          <figure class="guide-shot"><img loading="lazy" src="images/ipad-library.jpg" alt="横向きのiPadで並ぶLibraryとデッキ"></figure>
         </article>
         <article>
           <h3>Duo のテーブルトップ</h3>
-          <p>端末を途中まで折り曲げて置くと、下側に NOW PLAYING と操作キーが表示されます。下側の LIBRARY を押して音楽を探せます。</p>
+          <p>端末を途中まで折り曲げて置くと、下側に NOW PLAYING と操作キーが表示されます。下側の LIBRARY を押して音楽を探せます。</p><figure class="guide-shot"><img loading="lazy" src="images/duo-tabletop.jpg" alt="Duoのテーブルトップで下側にNOW PLAYINGと操作キーが表示された画面"></figure>
         </article>
       </div>
     </section>
@@ -73,27 +74,19 @@
     <section id="controls" class="section tinted" aria-labelledby="controls-title">
       <div class="section-head"><h2 id="controls-title">カセットと再生操作</h2></div>
       <div class="cards">
-        <article><h3>OPEN / CLOSE</h3><p>パネル右端のキーでドアを開閉します。Duo 内側や iPad 横向きの固定表示ではドアを開いたまま使うため、このキーは無効です。</p></article>
-          <figure class="inline-shot"><img loading="lazy" src="images/iphone-02-open.jpg" alt="ドアを開いたデッキの右端の操作キー"></figure>
-        <article><h3>カセットを交換する</h3><p>縦向きと Duo 外側では、ドアを開けてカセットを右にスワイプし、Library から選びます。Duo 内側と iPad 横向きでは、横に並んだ Library で選ぶと交換の動きが表示されます。</p></article>
-        <article><h3>再生・停止・曲送り</h3><p>再生キーで再生と一時停止を切り替え、停止キーで止めます。早送り・巻き戻しキーは短く押すと曲を移動し、長押しすると再生位置を前後に動かします。</p></article>
-          <figure class="inline-shot"><img loading="lazy" src="images/iphone-04-library-tracks.jpg" alt="曲一覧を開いた状態の再生操作パネル"></figure>
+        <article><h3>OPEN / CLOSE</h3><p>パネル右端のキーでドアを開閉します。Duo 内側や iPad 横向きの固定表示ではドアを開いたまま使うため、このキーは無効です。</p><figure class="guide-shot"><img loading="lazy" src="images/iphone-02-open.jpg" alt="ドアを開いたデッキの右端の操作キー"></figure></article>
+        <article><h3>カセットを交換する</h3><p>縦向きと Duo 外側では、ドアを開けてカセットを右にスワイプし、Library から選びます。Duo 内側と iPad 横向きでは、横に並んだ Library で選ぶと交換の動きが表示されます。</p><figure class="guide-shot"><img loading="lazy" src="images/iphone-library.jpg" alt="カセット交換時のLibraryとアルバム一覧"></figure></article>
+        <article><h3>再生・停止・曲送り</h3><p>再生キーで再生と一時停止を切り替え、停止キーで止めます。早送り・巻き戻しキーは短く押すと曲を移動し、長押しすると再生位置を前後に動かします。</p><figure class="guide-shot"><img loading="lazy" src="images/iphone-04-library-tracks.jpg" alt="曲一覧を開いた状態の再生操作パネル"></figure></article>
       </div>
     </section>
 
     <section id="devices" class="section dark" aria-labelledby="devices-title">
       <div class="section-head"><h2 id="devices-title">それぞれの画面で</h2></div>
       <dl>
-        <dt><strong>iPhone／iPad 縦向き</strong></dt>
-        <dd>ドアの開閉とカセットの右スワイプで、デッキと Library を切り替えます。</dd>
-          <figure class="inline-shot"><img loading="lazy" src="images/ipad-02-portrait-closed.jpg" alt="iPad縦向きのデッキ"></figure>
-        <dt><strong>iPad 横向き</strong></dt>
-        <dd>開いたデッキと Library を同時に表示します。音楽を探しながらパネルで再生を操作できます。</dd>
-          <figure class="inline-shot"><img loading="lazy" src="images/ipad-03-landscape-albums.jpg" alt="iPad横向きのアルバム一覧とデッキ"></figure>
-        <dt><strong>iPhone Duo</strong></dt>
-        <dd>閉じた外側画面では iPhone と同じ操作を使えます。開いた内側画面では、デッキと Library の固定表示に切り替わります。</dd>
-        <dt><strong>iPhone Duo のテーブルトップ表示</strong></dt>
-        <dd>上側にデッキ、下側に曲名やジャケット、再生位置、操作キーを表示します。下側のスライダーで再生位置を移動できます。</dd>
+        <div class="device-row"><dt><strong>iPhone／iPad 縦向き</strong></dt><dd><p>ドアの開閉とカセットの右スワイプで、デッキと Library を切り替えます。</p><div class="guide-shots"><figure class="guide-shot"><img loading="lazy" src="images/iphone-closed.jpg" alt="iPhone縦向きのプレーヤー"></figure><figure class="guide-shot"><img loading="lazy" src="images/ipad-02-portrait-closed.jpg" alt="iPad縦向きのプレーヤー"></figure></div></dd></div>
+        <div class="device-row"><dt><strong>iPad 横向き</strong></dt><dd><p>開いたデッキと Library を同時に表示します。音楽を探しながらパネルで再生を操作できます。</p><div class="guide-shots"><figure class="guide-shot"><img loading="lazy" src="images/ipad-03-landscape-albums.jpg" alt="iPad横向きのLibraryとデッキ"></figure></div></dd></div>
+        <div class="device-row"><dt><strong>iPhone Duo</strong></dt><dd><p>閉じた外側画面では iPhone と同じ操作を使えます。開いた内側画面では、デッキと Library の固定表示に切り替わります。</p><div class="guide-shots"><figure class="guide-shot"><img loading="lazy" src="images/duo-closed.jpg" alt="Duoの外側画面"></figure><figure class="guide-shot"><img loading="lazy" src="images/duo-open.jpg" alt="Duoの内側画面で並ぶLibraryとデッキ"></figure></div></dd></div>
+        <div class="device-row"><dt><strong>iPhone Duo のテーブルトップ表示</strong></dt><dd><p>上側にデッキ、下側に曲名やジャケット、再生位置、操作キーを表示します。下側のスライダーで再生位置を移動できます。</p><div class="guide-shots"><figure class="guide-shot"><img loading="lazy" src="images/duo-tabletop.jpg" alt="Duoのテーブルトップ表示"></figure></div></dd></div>
       </dl>
     </section>
 
@@ -102,10 +95,9 @@
         <h2 id="customize-title">本体カラーとカセットカラー</h2>
         <p>Library の歯車から端末の設定を開き、MEMORY SIDE -D の設定で選びます。変更はアプリに戻ると反映されます。</p>
       </div>
-      <div class="settings-grid">
-        <article><h3>本体カラー</h3><p>グラファイト、ブラック、シャンパンゴールド、シルバーグレー、ブロンズグレーの5色から選べます。</p></article>
-          <figure class="inline-shot"><img loading="lazy" src="images/iphone-05-champagne-smoke-gray.jpg" alt="シャンパンゴールドの本体とスモークグレーのカセット"></figure>
-        <article><h3>カセットカラー</h3><p>「カセットをランダムに表示」がオンのときは、カセットごとに5色から自動で色が決まります。色を固定するにはスイッチをオフにして、「カセットカラー（ランダムOFF時）」でブラック、チャコール、スモークグレー、ダークネイビー、ウォームグレーから選びます。ランダムをオンに戻しても手動選択は保存されます。</p></article>
+      <div class="palettes">
+        <article class="palette"><h3>本体カラー</h3><p>グラファイト、ブラック、シャンパンゴールド、シルバーグレー、ブロンズグレーの5色から選べます。</p><div class="guide-shots"><figure class="guide-shot"><img loading="lazy" src="images/body-1.jpg" alt="グラファイト"><figcaption>グラファイト</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/body-2.jpg" alt="ブラック"><figcaption>ブラック</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/body-3.jpg" alt="シャンパンゴールド"><figcaption>シャンパンゴールド</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/body-4.jpg" alt="シルバーグレー"><figcaption>シルバーグレー</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/body-5.jpg" alt="ブロンズグレー"><figcaption>ブロンズグレー</figcaption></figure></div></article>
+        <article class="palette"><h3>カセットカラー</h3><p>「カセットをランダムに表示」がオンのときは、カセットごとに5色から自動で色が決まります。色を固定するにはスイッチをオフにして、「カセットカラー（ランダムOFF時）」でブラック、チャコール、スモークグレー、ダークネイビー、ウォームグレーから選びます。ランダムをオンに戻しても手動選択は保存されます。</p><div class="guide-shots"><figure class="guide-shot"><img loading="lazy" src="images/cassette-1.jpg" alt="ブラック"><figcaption>ブラック</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/cassette-2.jpg" alt="チャコール"><figcaption>チャコール</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/cassette-3.jpg" alt="スモークグレー"><figcaption>スモークグレー</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/cassette-4.jpg" alt="ダークネイビー"><figcaption>ダークネイビー</figcaption></figure><figure class="guide-shot"><img loading="lazy" src="images/cassette-5.jpg" alt="ウォームグレー"><figcaption>ウォームグレー</figcaption></figure></div></article>
       </div>
     </section>
 
